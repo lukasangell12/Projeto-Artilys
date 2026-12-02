@@ -1,0 +1,6 @@
+{
+  "name": "ArtLys – Artesão do Lírio",
+  "description": "Vitrine digital, rede de artesãos, catálogo de insumos, agenda virtual de encomendas e tutoriais de artesanato.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
